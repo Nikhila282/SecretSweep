@@ -154,3 +154,14 @@ GitHub: https://github.com/Nikhila282/SecretSweep
 ## Conclusion
 
 SecretSweep provides a simple way to identify potentially exposed secrets in source code. It helps developers become more aware of security risks and encourages safer coding practices.
+## Screenshots
+
+### Homepage
+![SecretSweep Homepage](screenshots/homepage.png)
+
+### Scan Results
+![SecretSweep Scan Results](screenshots/scanresults.png)
+
+### Scan History
+![SecretSweep Scan History](screenshots/scanhistory.png)
+
