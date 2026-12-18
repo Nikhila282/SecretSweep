@@ -1,0 +1,10 @@
+body { margin: 0; font-family: system-ui, sans-serif; background: #f3f6f8; color: #17242d; }
+main { max-width: 720px; margin: auto; padding: 24px 16px; }
+textarea, input, select { box-sizing: border-box; width: 100%; padding: 10px; margin: 6px 0; font: inherit; border: 1px solid #9fb0bc; border-radius: 4px; }
+textarea { min-height: 80px; }
+.paste { min-height: 140px; font-family: monospace; }
+button { padding: 9px 16px; margin: 4px 8px 12px 0; border: 0; border-radius: 4px; background: #0b5c75; color: white; cursor: pointer; }
+.notice { padding: 12px; background: #fff2c2; white-space: pre-wrap; }
+details { background: white; padding: 12px; margin: 8px 0; border-left: 5px solid #c2562b; }
+details.solved { border-color: #2c7a4b; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; }
